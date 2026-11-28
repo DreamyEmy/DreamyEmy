@@ -7,6 +7,7 @@ Right now I'm diving into Python, Flutter and web development, with a growing cu
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 
 ### 🎮 When I'm not coding
 Watching anime and series, reading visual novels and playing games. I love getting lost in a good story 📚
